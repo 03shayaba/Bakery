@@ -1,5 +1,5 @@
 import { AnimatePresence, motion } from 'framer-motion'
-import { ArrowRight, ChevronLeft, ChevronRight } from 'lucide-react'
+import { ArrowRight } from 'lucide-react'
 import { useEffect, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { HERO_FEATURE_IMAGES } from '../../data/categories'
@@ -64,9 +64,6 @@ export default function HeroSection() {
     return () => clearInterval(timer)
   }, [])
 
-  const prev = () => setIndex((i) => (i - 1 + SLIDES.length) % SLIDES.length)
-  const next = () => setIndex((i) => (i + 1) % SLIDES.length)
-
   return (
     <section
       className={`relative overflow-hidden transition-colors duration-700 ${slide.bgClass}`}
@@ -120,41 +117,6 @@ export default function HeroSection() {
               </div>
             </motion.div>
           </AnimatePresence>
-
-          {/* Manual Slider Controls */}
-          <div className="mt-8 flex items-center justify-between gap-4 sm:mt-10 sm:justify-start">
-            <div className="flex items-center gap-2">
-              <button
-                onClick={prev}
-                aria-label="Previous slide"
-                className="flex h-9 w-9 cursor-pointer items-center justify-center rounded-full border border-burgundy/25 bg-ivory/80 text-burgundy transition hover:bg-burgundy hover:text-ivory"
-              >
-                <ChevronLeft className="h-4 w-4" />
-              </button>
-              <button
-                onClick={next}
-                aria-label="Next slide"
-                className="flex h-9 w-9 cursor-pointer items-center justify-center rounded-full border border-burgundy/25 bg-ivory/80 text-burgundy transition hover:bg-burgundy hover:text-ivory"
-              >
-                <ChevronRight className="h-4 w-4" />
-              </button>
-            </div>
-            <div className="flex items-center gap-2">
-              {SLIDES.map((s, idx) => (
-                <button
-                  key={s.id}
-                  onClick={() => setIndex(idx)}
-                  aria-label={`Go to slide ${idx + 1}: ${s.caption}`}
-                  className={`h-2 cursor-pointer rounded-full transition-all duration-300 ${
-                    idx === index ? 'w-8 bg-burgundy' : 'w-2 bg-burgundy/30 hover:bg-burgundy/60'
-                  }`}
-                />
-              ))}
-            </div>
-            <span className="hidden text-xs font-medium tracking-wider text-cocoa uppercase sm:inline">
-              0{index + 1} / 0{SLIDES.length}
-            </span>
-          </div>
         </div>
 
         {/* Right Editorial Arch Image */}
