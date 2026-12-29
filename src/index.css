@@ -1,0 +1,86 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ivory: #fff9f2;
+  --color-blush: #f8d8d8;
+  --color-burgundy: #781d35;
+  --color-burgundy-dark: #5c1427;
+  --color-chocolate: #492c28;
+  --color-cocoa: #6e4a44;
+  --color-rose: #d87991;
+  --color-peach: #fbe8df;
+  --color-pistachio: #dce5cd;
+  --color-pistachio-dark: #c5d4ae;
+
+  --font-serif: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "DM Sans", system-ui, -apple-system, sans-serif;
+  --font-script: "Caveat", cursive;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    background-color: #fff9f2;
+    color: #492c28;
+    overflow-x: clip;
+  }
+
+  body {
+    overflow-x: clip;
+    background-color: #fff9f2;
+    background-image: radial-gradient(rgba(120, 29, 53, 0.03) 1px, transparent 0);
+    background-size: 28px 28px;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-serif);
+  }
+}
+
+/* Subtle paper card texture */
+.paper-surface {
+  background-color: #fffdf9;
+  background-image:
+    radial-gradient(rgba(73, 44, 40, 0.025) 1px, transparent 0),
+    linear-gradient(180deg, rgba(255, 255, 255, 0.7), rgba(255, 249, 242, 0.6));
+  background-size: 20px 20px, 100% 100%;
+}
+
+/* Arch photo mask */
+.arch-frame {
+  border-radius: 9999px 9999px 1.25rem 1.25rem;
+}
+
+/* Hide scrollbars cleanly for horizontal carousels */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Custom Swiper pagination */
+.bakery-swiper .swiper-pagination-bullet {
+  background: #d87991;
+  opacity: 0.4;
+  transition: all 0.25s ease;
+}
+.bakery-swiper .swiper-pagination-bullet-active {
+  background: #781d35;
+  opacity: 1;
+  width: 22px;
+  border-radius: 9999px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
