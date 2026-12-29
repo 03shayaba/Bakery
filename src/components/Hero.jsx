@@ -1,4 +1,4 @@
-import { ArrowRight, Clock, Sparkles } from 'lucide-react'
+import { ArrowRight, Clock } from 'lucide-react'
 
 export default function Hero() {
   return (
@@ -6,7 +6,6 @@ export default function Hero() {
       <div className="mx-auto grid max-w-6xl items-center gap-12 px-4 sm:px-6 lg:grid-cols-2 lg:px-8">
         <div>
           <div className="mb-5 inline-flex items-center gap-2 rounded-full border border-amber-300/70 bg-amber-100/80 px-3.5 py-1 text-xs font-semibold text-amber-900">
-            <Sparkles className="h-3.5 w-3.5" />
             Baked fresh every morning at 5:00 AM
           </div>
 

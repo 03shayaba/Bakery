@@ -77,7 +77,7 @@ export default function Navbar({ onOpenSearch }) {
               <CherryCakeMark className="h-8 w-8 shrink-0 text-burgundy transition-transform duration-300 group-hover:rotate-6 sm:h-10 sm:w-10" />
               <div className="min-w-0 leading-tight">
                 <span className="block truncate font-serif text-lg font-bold tracking-tight text-burgundy sm:text-[22px]">
-                  {businessConfig.brandName}
+                  Bakers Cake
                 </span>
                 <span className="hidden font-script text-sm leading-none text-cocoa sm:block">
                   by {businessConfig.ownerName}
@@ -269,7 +269,7 @@ export default function Navbar({ onOpenSearch }) {
                 <div className="flex items-center gap-2">
                   <CherryCakeMark className="h-8 w-8 text-burgundy" />
                   <span className="font-serif text-lg font-bold text-burgundy">
-                    {businessConfig.brandName}
+                    Bakers Cake
                   </span>
                 </div>
                 <button

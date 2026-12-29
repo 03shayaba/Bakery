@@ -19,7 +19,7 @@ export default function Footer() {
                 </span>
                 <div>
                   <p className="font-serif text-2xl font-bold leading-none text-ivory">
-                    {businessConfig.brandName}
+                    Bakers Cake
                   </p>
                   <p className="font-script text-base text-blush">
                     baked by {businessConfig.ownerName}

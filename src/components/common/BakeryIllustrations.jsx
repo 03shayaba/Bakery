@@ -58,20 +58,6 @@ export function CherryCakeMark({ className = 'w-8 h-8' }) {
 }
 
 /**
- * Hand-drawn sparkle flourish
- */
-export function SparkleDoodle({ className = 'w-6 h-6 text-rose' }) {
-  return (
-    <svg viewBox="0 0 32 32" fill="none" className={className} aria-hidden="true">
-      <path
-        d="M16 3C16.5 11 21 15.5 29 16C21 16.5 16.5 21 16 29C15.5 21 11 16.5 3 16C11 15.5 15.5 11 16 3Z"
-        fill="currentColor"
-      />
-    </svg>
-  )
-}
-
-/**
  * Hand-drawn whisk illustration
  */
 export function WhiskIllustration({ className = 'w-16 h-16' }) {
@@ -185,9 +171,6 @@ export function EmptyCakeStandIllustration({ className = 'w-48 h-48' }) {
         strokeDasharray="6 4"
       />
       <circle cx="100" cy="20" r="6" fill="#781D35" stroke="#492C28" strokeWidth="2" />
-      {/* Little sparkles */}
-      <path d="M36 42L38 48L44 50L38 52L36 58L34 52L28 50L34 48L36 42Z" fill="#D87991" />
-      <path d="M164 56L165.5 60.5L170 62L165.5 63.5L164 68L162.5 63.5L158 62L162.5 60.5L164 56Z" fill="#781D35" />
     </svg>
   )
 }

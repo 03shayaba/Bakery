@@ -1,7 +1,6 @@
 import { ArrowRight } from 'lucide-react'
 import { Link } from 'react-router-dom'
 import { HERO_FEATURE_IMAGES } from '../../data/categories'
-import { SparkleDoodle } from '../common/BakeryIllustrations'
 
 const STEPS = [
   { num: '01', title: 'Choose your flavour', desc: 'From rich chocolate ganache to strawberry cream.' },
@@ -24,7 +23,6 @@ export default function CustomCakeExperience() {
               className="aspect-[4/5] w-full object-cover"
             />
           </div>
-          <SparkleDoodle className="pointer-events-none absolute -bottom-4 -left-3 h-9 w-9 text-burgundy/60" />
         </div>
 
         {/* Right Content */}

@@ -124,9 +124,6 @@ export default function CakePreviewSvg({ shape = 'Round', colorHex = '#F8D8D8', 
           </text>
         )}
 
-        {/* Subtle sparkles */}
-        <path d="M52 74L54 80L60 82L54 84L52 90L50 84L44 82L50 80L52 74Z" fill="#D87991" />
-        <path d="M268 88L269.5 93L275 94.5L269.5 96L268 101L266.5 96L261 94.5L266.5 93L268 88Z" fill="#781D35" />
       </svg>
 
       <div className="mt-2 text-center">

@@ -1,4 +1,4 @@
-import { ArrowRight, Sparkles } from 'lucide-react'
+import { ArrowRight, Heart } from 'lucide-react'
 import { Link } from 'react-router-dom'
 import aboutBaking from '../assets/images/about-baking.jpg'
 import catCupcakes from '../assets/images/cat-cupcakes.jpg'
@@ -85,7 +85,7 @@ export default function About() {
               },
             ].map((item) => (
               <div key={item.title} className="paper-surface rounded-2xl border border-blush p-7 shadow-xs">
-                <Sparkles className="h-5 w-5 text-rose" />
+                <Heart className="h-5 w-5 text-rose" />
                 <h3 className="mt-4 font-serif text-2xl font-semibold text-chocolate">
                   {item.title}
                 </h3>

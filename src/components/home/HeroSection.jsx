@@ -3,7 +3,7 @@ import { ArrowRight } from 'lucide-react'
 import { useEffect, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { HERO_FEATURE_IMAGES } from '../../data/categories'
-import { SparkleDoodle, TwinCherries } from '../common/BakeryIllustrations'
+import { TwinCherries } from '../common/BakeryIllustrations'
 
 const SLIDES = [
   {
@@ -69,10 +69,6 @@ export default function HeroSection() {
       className={`relative overflow-hidden transition-colors duration-700 ${slide.bgClass}`}
       aria-label="Featured bakery showcase"
     >
-      {/* Subtle decorative flourishes */}
-      <SparkleDoodle className="pointer-events-none absolute top-10 left-8 h-6 w-6 text-rose/60" />
-      <SparkleDoodle className="pointer-events-none absolute bottom-16 left-1/3 hidden h-5 w-5 text-burgundy/30 lg:block" />
-
       <div className="mx-auto grid max-w-7xl items-center gap-8 px-4 py-10 sm:gap-10 sm:px-6 sm:py-16 lg:grid-cols-12 lg:gap-8 lg:px-8 lg:py-20">
         {/* Left Copy */}
         <div className="relative z-10 lg:col-span-6">
@@ -157,8 +153,6 @@ export default function HeroSection() {
                 <p className="mt-0.5 text-[11px] font-medium text-chocolate sm:text-xs">{slide.caption}</p>
               </div>
             </motion.div>
-
-            <SparkleDoodle className="pointer-events-none absolute -top-4 right-4 h-7 w-7 text-burgundy/70 sm:-top-5 sm:right-6 sm:h-8 sm:w-8" />
           </div>
         </div>
       </div>
